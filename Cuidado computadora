@@ -1,0 +1,89 @@
+nes un ejemplo completo de una página HTML con los 7 cuidados de la computadora, cada uno con una breve explicación y una imagen ilustrativa (usando enlaces a imágenes públicas de Internet):
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>7 Cuidados de la Computadora</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      margin: 0;
+      padding: 20px;
+    }
+    h1 {
+      text-align: center;
+      color: #333;
+    }
+    .cuidados {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    .cuidado {
+      background-color: #fff;
+      padding: 15px;
+      margin: 20px 0;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    .cuidado img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+    }
+    .cuidado h2 {
+      color: #0066cc;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>7 Cuidados de la Computadora</h1>
+  <div class="cuidados">
+
+    <div class="cuidado">
+      <h2>1. Mantener la computadora limpia</h2>
+      <p>Es importante limpiar regularmente el teclado, pantalla y ventilaciones. El polvo puede causar sobrecalentamiento y fallos en el hardware.</p>
+      <img src="https://cdn.pixabay.com/photo/2017/10/10/21/46/cleaning-2833233_1280.jpg" alt="Limpieza de computadora">
+    </div>
+
+    <div class="cuidado">
+      <h2>2. Usar un antivirus actualizado</h2>
+      <p>El antivirus protege tu sistema contra virus, malware y otras amenazas. Siempre mantenlo actualizado para máxima protección.</p>
+      <img src="https://cdn.pixabay.com/photo/2017/08/10/07/32/security-2616260_1280.jpg" alt="Antivirus">
+    </div>
+
+    <div class="cuidado">
+      <h2>3. No comer ni beber cerca</h2>
+      <p>Los líquidos pueden dañar seriamente los componentes internos si se derraman. También se acumulan migajas que ensucian y dañan el teclado.</p>
+      <img src="https://cdn.pixabay.com/photo/2016/03/09/09/30/coffee-1245953_1280.jpg" alt="Comida y bebida cerca de computadora">
+    </div>
+
+    <div class="cuidado">
+      <h2>4. Hacer copias de seguridad</h2>
+      <p>Realizar respaldos de tus archivos importantes evita la pérdida de información en caso de fallo del sistema o ataque de virus.</p>
+      <img src="https://cdn.pixabay.com/photo/2016/10/04/13/53/backup-1713073_1280.jpg" alt="Copia de seguridad">
+    </div>
+
+    <div class="cuidado">
+      <h2>5. No sobrecargar el sistema</h2>
+      <p>Evita abrir muchos programas a la vez o instalar software innecesario. Esto ralentiza el equipo y puede dañar el disco duro o la RAM.</p>
+      <img src="https://cdn.pixabay.com/photo/2015/12/09/17/12/loading-1082371_1280.png" alt="Sistema lento">
+    </div>
+
+    <div class="cuidado">
+      <h2>6. Protegerla contra subidas de tensión</h2>
+      <p>Utiliza un regulador de voltaje o UPS para evitar que una subida de corriente dañe la fuente de poder u otros componentes.</p>
+      <img src="https://cdn.pixabay.com/photo/2013/07/12/14/01/power-strip-147602_1280.png" alt="Protección eléctrica">
+    </div>
+
+    <div class="cuidado">
+      <h2>7. Apagarla correctamente</h2>
+      <p>Apagar el equipo desde el sistema operativo evita errores de sistema y protege los archivos del disco duro.</p>
+      <img src="https://cdn.pixabay.com/photo/2016/03/31/19/58/shutdown-1292371_1280.png" alt="Apagar computadora">
+    </div>
+
+  </div>
+
+</body>
+</html>
